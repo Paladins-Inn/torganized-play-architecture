@@ -3,4 +3,4 @@ klenkes74 <klenkes74@paladins-inn.de>
 
 == Table of Content
 
-include::partial$nav-admins.adoc[]
+include::_nav.adoc[]
