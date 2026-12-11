@@ -1,0 +1,12 @@
+---
+name: dcis
+version: ~
+title: Delphi Council Information System
+nav:
+  - modules/ROOT/pages/_nav.adoc
+  - modules/arc42/pages/_nav.adoc
+  - modules/ROOT/pages/_nav.bottom.adoc
+
+asciidoc:
+  attributes:
+    asamBibliography: 'ROOT:torg-eternity.bib'

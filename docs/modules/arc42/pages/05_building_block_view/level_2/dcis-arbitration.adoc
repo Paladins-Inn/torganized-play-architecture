@@ -1,0 +1,7 @@
+= Level 2: dcis-arbitration
+
+include::partial$config.adoc[]
+
+_*TBD*_
+
+<<<

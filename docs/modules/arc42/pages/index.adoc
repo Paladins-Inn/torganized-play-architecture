@@ -1,0 +1,14 @@
+= DCIS System Architecture
+include::partial$config.adoc[]
+
+[NOTE]
+====
+You can download this documentation in PDF format:
+
+https://docs.paladins-inn.de/architecture/dcis-systemarchitecture.pdf
+====
+
+This is the system architecture for the DCISfootnote:[DCIS stands for Delphi Council Information System.
+It is an in-game styled system for organizing game tables of Torg games.
+The objective is to build a shared campaign for the possibility wars that are the back-story of all Torg Eternity game sessions.
+].

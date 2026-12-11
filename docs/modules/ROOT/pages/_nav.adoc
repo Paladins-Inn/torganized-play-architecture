@@ -1,0 +1,8 @@
+* xref:for-players/index.adoc[]
+include::for-players/_nav.adoc[]
+* xref:for-gms/index.adoc[]
+include::for-gms/_nav.adoc[]
+* xref:for-judges/index.adoc[]
+include::for-judges/_nav.adoc[]
+* xref:for-admins/index.adoc[]
+include::for-admins/_nav.adoc[]
